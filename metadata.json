@@ -1,0 +1,5 @@
+{
+  "name": "HabitFlow",
+  "description": "A lightweight, offline-first habit and goal tracking application with analytics.",
+  "requestFramePermissions": []
+}
